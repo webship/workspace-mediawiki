@@ -1,0 +1,12 @@
+[
+  "--install --add-users --visual-editor` from a sites folder (dev, test, sandboxes, demos),",
+  ".ddev.site,",
+  "` says what the wiki is; `--run \"",
+  "` sets up webship-js with the MediaWiki step pack; `--run` runs the suite.",
+  "`), installed by its own installer",
+  "`bash cmd-mediawiki-project.sh",
+  "`bash cmd-tools-mediawiki-maintenance.sh",
+  "`bash cmd-tools-testing.sh",
+  "from the release tarball (the current stable release, or `--mediawiki-version",
+  "in a container like every other project (project type php, the wiki at the docroot): on DDEV by default, at https://"
+]

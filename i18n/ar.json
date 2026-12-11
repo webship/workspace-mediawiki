@@ -1,0 +1,13 @@
+{
+  "--install --add-users --visual-editor` from a sites folder (dev, test, sandboxes, demos),": "--install --add-users --visual-editor` من مجلد مواقع (dev، test، sandboxes، demos)،",
+  ".ddev.site,": ".ddev.site،",
+  "` says what the wiki is; `--run \"": "` يذكر ما هي الويكي؛ و`--run \"",
+  "` sets up webship-js with the MediaWiki step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات MediaWiki؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`), installed by its own installer": "`)، مثبّتة بمثبّتها الخاص",
+  "`bash cmd-mediawiki-project.sh": "`bash cmd-mediawiki-project.sh",
+  "`bash cmd-tools-mediawiki-maintenance.sh": "`bash cmd-tools-mediawiki-maintenance.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "from the release tarball (the current stable release, or `--mediawiki-version": "من أرشيف الإصدار (الإصدار المستقر الحالي، أو `--mediawiki-version",
+  "in a container like every other project (project type php, the wiki at the docroot): on DDEV by default, at https://": "في حاوية مثل أي مشروع آخر (نوع المشروع php، والويكي في جذر المستندات): على DDEV افتراضيًا، على https://",
+  "MediaWiki": "MediaWiki"
+}
