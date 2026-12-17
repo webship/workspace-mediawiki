@@ -1,5 +1,9 @@
 # @webship.co/workspace-mediawiki
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-mediawiki) · [GitHub](https://github.com/webship/workspace-mediawiki) · [Issues](https://github.com/webship/workspace-mediawiki/issues) · [Releases](https://github.com/webship/workspace-mediawiki/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/mediawiki) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 MediaWiki for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder
 that makes a real wiki in a container from the MediaWiki release tarball, installed by its own
 installer, a maintenance tool for the wikis it built, the default accounts, the
@@ -13,7 +17,7 @@ row's Users menu does not apply to a wiki: see [The default accounts](#the-defau
 
 It is made from the reference platform plugin, `@webship.co/workspace-wordpress`.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -22,6 +26,8 @@ bash core/scripts/plugins.sh --activate mediawiki --with-needs                  
 bash core/scripts/plugins.sh --install mediawiki                                       # commands, functions, args, AI items
 bash core/scripts/plugins.sh --configure mediawiki                                     # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require mediawiki --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -90,6 +96,18 @@ only this:
 | Server | Nothing to add | The rule MediaWiki documents for nginx, so `rest.php/v1/…` reaches the REST API (the search suggestions and the visual editor need it), and the job queue as a service of the web container (`runJobs --wait`) |
 | Accounts | WP-CLI | The maintenance scripts `createAndPromote` and `resetUserEmail`; cancelling blocks (`blockUsers`) |
 | Users menu of the row | Reads the project type | Does not apply (the type is `php`): `cmd-tools-mediawiki-maintenance.sh --add-users`, or `cmd-tools-add-users.sh <name> mediawiki` |
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of MediaWiki (the build makes them with its own tools).
+
+| User | Role in MediaWiki | What they can do |
+| --- | --- | --- |
+| `administrator` | sysop, bureaucrat | Protects, deletes, blocks, grants rights |
+| `editor` | autoconfirmed | Edits semi-protected pages, moves, uploads |
+| `reader` | user (no group) | A new account: refused semi-protected pages |
+
+Roles as MediaWiki documents them: https://www.mediawiki.org/wiki/Manual:User_rights
 
 ## The commands
 
